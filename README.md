@@ -1,5 +1,7 @@
 # BHX MCP
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Authenticated Bach Hoa Xanh MCP server over stdio, integrated with Hermes (`mcp_servers.bhx`). Guarded cart mutations only — **no checkout, no payment, no order placement** anywhere in this codebase.
 
 ## Status (2026-10-30)
@@ -55,3 +57,7 @@ Register in Hermes as an stdio server pointing at `src/server.mjs`; `scripts/too
 - [failure-path regression + snapshot review](docs/failure-paths.md)
 - [per-store price localization](docs/localization.md)
 - [login / session-expiry gate (actionable auth state)](docs/login-gate.md)
+
+## License
+
+[MIT](LICENSE).

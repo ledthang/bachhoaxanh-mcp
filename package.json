@@ -2,6 +2,7 @@
   "name": "bhx-mcp",
   "version": "0.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Authenticated BHX MCP stdio server with guarded cart mutations; live generalized acceptance pending",
   "engines": {
